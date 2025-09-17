@@ -1,0 +1,81 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+.slider {
+  border: 2px solid red;
+  width: 500px;
+  height: 500px;
+  position: relative;
+  margin: 50px auto;
+}
+.panel {
+  width: 100%;
+  height: 100%;
+}
+.panel li {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+.panel li:nth-child(1) {
+  background-image: url(../img/pic1.jpg);
+  display: block;
+}
+.panel li:nth-child(2) {
+  background-image: url(../img/pic2.jpg);
+}
+.panel li:nth-child(3) {
+  background-image: url(../img/pic3.jpg);
+}
+.panel li:nth-child(4) {
+  background-image: url(../img/pic4.jpg);
+}
+
+/*navi*/
+.navi {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  display: flex;
+  gap: 5px;
+  transform: translateX(-50%);
+  align-items: center;
+  justify-content: center;
+}
+.navi li:nth-child(2) {
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  justify-content: space-between;
+  display: flex;
+}
+.navi li:nth-child(2) span {
+  margin: 0px 10px;
+}
+.bar {
+  width: 200px;
+  height: 3px;
+  background-color: #666;
+}
+.bar > div {
+  background-color: blue;
+  width: 25%;
+  height: 100%;
+}
